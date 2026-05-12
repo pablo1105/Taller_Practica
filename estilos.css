@@ -360,6 +360,7 @@ h1 .accent {
   background: var(--clr-accent);
   border-color: var(--clr-accent);
   color: #0f0f13;
+  transform: translateY(-50%) scale(1.1);
 }
 
 /* ── Dots ────────────────────────────────────────────────────────── */
@@ -486,9 +487,14 @@ h1 .accent {
 }
 
 /* ── Responsive ──────────────────────────────────────────────────── */
+@media (max-width: 960px) {
+  .ctrl-btn[aria-label="Anterior"] { left: 10px; }
+  .ctrl-btn[aria-label="Siguiente"] { right: 10px; }
+}
+
 @media (max-width: 600px) {
   .carousel {
-    height: 260px;
+    height: 320px;
   }
   .upload-form {
     flex-direction: column;
